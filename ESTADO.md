@@ -1,3 +1,13 @@
+# Revisão de ícones · 2026-12-04
+
+Base de produção: `406ace0`, com o PR #2 integrado. Nova branch: `fix/icones-referencia-20261204`.
+
+Seis ícones de conteúdo recuperam a geometria Lucide observada na referência editorial: paleta, coração, microscópio, Terra, aperto de mãos e livro aberto. SVGs locais, traço arredondado de 2 unidades e dimensão de 40px. Sem novas dependências no navegador. Licença distribuída com os assets.
+
+Build e verificações estruturais/SEO aprovados para raiz e staging. 117 verificações de navegador locais aprovadas. Comparação dos seis desenhos e dimensões com a referência aprovada em 1440px/390px; capturas em docs/review. CI e publicação da prévia registradas no novo PR. Produção permanece inalterada até aprovação e merge. Nenhuma URL editorial nova, alterada ou removida; seis idiomas preservados. Playwright de desenvolvimento atualizado de 1.65.0 para 1.65.2; auditoria npm sem avisos.
+
+## Histórico do candidato SEO (já integrado)
+
 # Estado
 
 Candidato SEO e interface em revisão no PR #2, branch `feat/seo-metadata`. Produção permanece na main `ba1d46e`; não integrada por este candidato.

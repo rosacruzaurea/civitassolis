@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate static HTML. Python standard library only; no browser framework."""
 import os,json,html,shutil,subprocess
-from icons import social_icon, language_flag
+from icons import social_icon, language_flag, content_icon, production_icon
 from seo import description as seo_description, metadata as seo_metadata
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -33,9 +33,6 @@ def link(href,text,cls='button',external=False):
  attrs=f' aria-label="{esc(label)}" title="{esc(label)}" data-social="{network}"' if network else ''
  return f'<a class="{cls}{" social-icon-link" if network else ""}" href="{esc(href)}"'+(' target="_blank" rel="noopener noreferrer"' if external else '')+attrs+'>'+(social_icon(network) if network else esc(text))+'</a>'
 
-def icon(name):
- paths={'art':'M5 20l14-14M12 5l7 7M4 20l4-1-3-3-1 4','spirit':'M12 3l3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6','science':'M9 3v7l-5 9a1 1 0 001 2h14a1 1 0 001-2l-5-9V3M8 3h8M7 15h10','book':'M3 4h7l2 2 2-2h7v16h-7l-2 1-2-1H3V4M12 6v15','chat':'M4 4h16v13H9l-5 4V4','globe':'M3 12h18M12 3a9 9 0 100 18 9 9 0 000-18M12 3c-6 5-6 13 0 18 6-5 6-13 0-18'}
- return f'<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="{paths[name]}"/></svg>'
 def nav(l,r):
  names=['Home','Missão, Visão e Valores','Publicações','YouTube','Instagram','Contato'];routes=ROUTES[:6]
  return ''.join(f'<a href="{url(p,l)}"'+(' aria-current="page"' if p==r else '')+'>'+esc(PUB[l]['eyebrow'].split(' Civitas')[0] if p=='publicacoes' else tr(n,l))+'</a>' for n,p in zip(names,routes))
@@ -49,7 +46,7 @@ def hero(title,desc,l,tone='warm',extra=''):
 def globals_section(l):
  data=GLOBAL[l];base=GLOBAL['pt']['items'];cards=[];panels=[]
  for i,item in enumerate(data['items']):
-  cards.append(f'<article class="global-card">{icon(["book","chat","globe"][i])}<h3>{esc(item["title"])}</h3><p>{esc(item["body"])}</p><button class="text-button js-only" data-panel="panel-{i}" aria-controls="panel-{i}" aria-expanded="false">{esc(data["more"])}</button></article>')
+  cards.append(f'<article class="global-card">{([production_icon("book"),content_icon("handshake"),production_icon("globe")][i])}<h3>{esc(item["title"])}</h3><p>{esc(item["body"])}</p><button class="text-button js-only" data-panel="panel-{i}" aria-controls="panel-{i}" aria-expanded="false">{esc(data["more"])}</button></article>')
   media=''.join(img(p,item['title']+' '+str(n+1)).replace('<img ', '<img tabindex="0" ') for n,p in enumerate(base[i]['images']))
   panels.append(f'<section class="global-panel" id="panel-{i}" data-global-panel><div class="panel-media count-{len(base[i]["images"])}">{media}</div><div><h3>{esc(item["title"])}</h3><p>{esc(item["detail"])}</p>'+ (link(url('publicacoes',l),PUB[l]['title'],'text-link') if i==0 else '')+'</div></section>')
  return f'<section id="trabalho-global" class="section soft"><div class="wrap"><h2 class="center">{esc(tr("Trabalho Global",l))}</h2><div class="grid three">'+''.join(cards)+'</div>'+''.join(panels)+'</div></section>'
@@ -66,7 +63,7 @@ def home(l):
  controls=''.join(f'<button data-slide="{i}" aria-label="{i+1}" aria-pressed="{str(i==0).lower()}"></button>' for i in range(5))
  h=f'''<section class="home-hero">{slides}<div class="hero-shade"></div><div class="hero-copy wrap"><h1>{esc(tr(s[0],l))}</h1><p>{esc(tr(s[1],l))}</p><div class="actions">{link(url('missao-visao-valores',l),tr(s[2],l))}{link('#trabalho-global',tr(s[3],l),'button secondary')}</div></div><div class="slide-controls js-only">{controls}<button class="pause" data-pause data-resume="{UI[l]['resume']}" data-pause-label="{UI[l]['pause']}">{UI[l]['pause']}</button></div></section>'''
  org=f'<section class="section"><div class="wrap narrow center"><h2>{esc(tr(s[4],l))}</h2>'+''.join(para(t,l) for t in s[5:8])+f'<div class="organization-video"><button class="video-poster js-only" data-video="-nEZsZAjCrk" data-video-title="Instituto Civitas Solis - Objetivos Institucionais">{img("assets/channel-cover.jpg")}<span>▶ {UI[l]["play"]}</span></button>{link("https://www.youtube.com/watch?v=-nEZsZAjCrk","Instituto Civitas Solis - Objetivos Institucionais ↗","text-link",True)}</div></div></section>'
- pillars='<section class="section soft"><div class="wrap"><h2 class="center">'+esc(tr(s[8],l))+'</h2><div class="grid three">'+''.join(f'<article class="pillar">{icon(ic)}<h3>{esc(tr(s[i],l))}</h3>{para(s[i+1],l)}</article>' for i,ic in [(9,'art'),(11,'spirit'),(13,'science')])+'</div></div></section>'
+ pillars='<section class="section soft"><div class="wrap"><h2 class="center">'+esc(tr(s[8],l))+'</h2><div class="grid three">'+''.join(f'<article class="pillar">{content_icon(ic)}<h3>{esc(tr(s[i],l))}</h3>{para(s[i+1],l)}</article>' for i,ic in [(9,'palette'),(11,'heart'),(13,'microscope')])+'</div></div></section>'
  return h+org+pillars+globals_section(l)+f'<section class="section"><div class="wrap"><h2 class="center">{esc(tr("Nosso YouTube",l))}</h2>{gallery(l)}</div></section>'+contact(l,True)
 def mission(l):
  s=PAGES['vy']['text'];v=PAGES['vy']['arrays'][0]

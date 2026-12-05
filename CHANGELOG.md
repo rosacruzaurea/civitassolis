@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3 · Em revisão
+
+- Restaurados os símbolos de Arte, Espiritualidade, Ciência e Diálogos conforme a referência. Publicações (livro) e Parcerias (globo) preservados como na produção. SVGs locais, licença Lucide incluída.
+- Traço arredondado e40px nos quatro símbolos novos; traço1.6 e48px nos dois preservados. Rotas e traduções preservadas.
+- Playwright de testes atualizado para 1.65.2.
+
 ## 0.1.2 · Em revisão
 
 - Links de redes sociais com ícones SVG locais e nomes acessíveis. Seletor de idiomas com bandeiras, sem alterar rotas.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate static HTML. Python standard library only; no browser framework."""
 import os,json,html,shutil,subprocess
-from icons import social_icon, language_flag, content_icon
+from icons import social_icon, language_flag, content_icon, production_icon
 from seo import description as seo_description, metadata as seo_metadata
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -46,7 +46,7 @@ def hero(title,desc,l,tone='warm',extra=''):
 def globals_section(l):
  data=GLOBAL[l];base=GLOBAL['pt']['items'];cards=[];panels=[]
  for i,item in enumerate(data['items']):
-  cards.append(f'<article class="global-card">{content_icon(["earth","handshake","book-open"][i])}<h3>{esc(item["title"])}</h3><p>{esc(item["body"])}</p><button class="text-button js-only" data-panel="panel-{i}" aria-controls="panel-{i}" aria-expanded="false">{esc(data["more"])}</button></article>')
+  cards.append(f'<article class="global-card">{([production_icon("book"),content_icon("handshake"),production_icon("globe")][i])}<h3>{esc(item["title"])}</h3><p>{esc(item["body"])}</p><button class="text-button js-only" data-panel="panel-{i}" aria-controls="panel-{i}" aria-expanded="false">{esc(data["more"])}</button></article>')
   media=''.join(img(p,item['title']+' '+str(n+1)).replace('<img ', '<img tabindex="0" ') for n,p in enumerate(base[i]['images']))
   panels.append(f'<section class="global-panel" id="panel-{i}" data-global-panel><div class="panel-media count-{len(base[i]["images"])}">{media}</div><div><h3>{esc(item["title"])}</h3><p>{esc(item["detail"])}</p>'+ (link(url('publicacoes',l),PUB[l]['title'],'text-link') if i==0 else '')+'</div></section>')
  return f'<section id="trabalho-global" class="section soft"><div class="wrap"><h2 class="center">{esc(tr("Trabalho Global",l))}</h2><div class="grid three">'+''.join(cards)+'</div>'+''.join(panels)+'</div></section>'

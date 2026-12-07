@@ -1,3 +1,9 @@
+# Remoção de link duplicado · 2026-12-07
+
+Mesmo PR #3: removido o link redundante abaixo do vídeo de Nossa Organização. O botão de reprodução continua. Sem JavaScript, há apenas um link alternativo com o mesmo rótulo do botão, sem duplicação nem perda de acesso ao vídeo. Alteração comum aos seis idiomas; demais conteúdos preservados. Produção inalterada.
+
+## Histórico da revisão anterior
+
 # Complemento editorial · 2026-12-07
 
 No mesmo PR #3: chamada da home em português passa a “Conheça Nossa Missão, Visão e Valores”; botão do vídeo em Nossa Organização passa a “Assista”. Destino do link e vídeo preservados. Demais rótulos de reprodução e versões em outros idiomas preservados. Apenas index.html em português muda na saída, além do manifesto de publicação. Produção não alterada; revisão e merge pendentes.

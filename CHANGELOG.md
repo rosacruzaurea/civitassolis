@@ -2,6 +2,8 @@
 
 ## 0.1.3 · Em revisão
 
+- Removido o link duplicado do vídeo institucional; alternativa de acesso mantida apenas sem JavaScript.
+
 - Na home em português: “Conheça Nossa Missão, Visão e Valores” e “Assista” no vídeo de Nossa Organização. Destinos e demais idiomas preservados.
 
 - Restaurados os símbolos de Arte, Espiritualidade, Ciência e Diálogos conforme a referência. Publicações (livro) e Parcerias (globo) preservados como na produção. SVGs locais, licença Lucide incluída.

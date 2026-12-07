@@ -1,3 +1,7 @@
+# Complemento editorial · 2026-12-07
+
+No mesmo PR #3: chamada da home em português passa a “Conheça Nossa Missão, Visão e Valores”; botão do vídeo em Nossa Organização passa a “Assista”. Destino do link e vídeo preservados. Demais rótulos de reprodução e versões em outros idiomas preservados. Apenas index.html em português muda na saída, além do manifesto de publicação. Produção não alterada; revisão e merge pendentes.
+
 # Revisão de ícones · 2026-12-05
 
 PR #3, branch `fix/icones-referencia-20261204`. Produção permanece `406ace0`.

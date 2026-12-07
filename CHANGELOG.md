@@ -2,6 +2,8 @@
 
 ## 0.1.3 · Em revisão
 
+- Na home em português: “Conheça Nossa Missão, Visão e Valores” e “Assista” no vídeo de Nossa Organização. Destinos e demais idiomas preservados.
+
 - Restaurados os símbolos de Arte, Espiritualidade, Ciência e Diálogos conforme a referência. Publicações (livro) e Parcerias (globo) preservados como na produção. SVGs locais, licença Lucide incluída.
 - Traço arredondado e40px nos quatro símbolos novos; traço1.6 e48px nos dois preservados. Rotas e traduções preservadas.
 - Playwright de testes atualizado para 1.65.2.

@@ -1,3 +1,15 @@
+# Menu permanente no desktop · 2026-12-08
+
+Mesmo PR #3: navegação sempre visível na barra superior a partir de 768px; menu retrátil mantido abaixo dessa largura. Links podem quebrar linha quando necessário, sem desaparecer. Seis idiomas e destinos preservados; zero alterações de URLs. Builds raiz/staging e verificação dirigida local em Chrome aprovados. CI e publicação do novo candidato devem ser conferidas no head enviado. Produção permanece inalterada; merge depende de revisão e pedido concreto.
+
+## Histórico
+
+# Prévia confirmada · 2026-12-08
+
+PR #3 aberto em a4f78c3; staging 990207c, deploy 47958425310 concluído. CI 119/119 aprovada. Verificação pública dirigida em Chrome 1440/390px e dez arquivos HTTP/hash aprovados. Manifesto público corresponde ao head do PR. Produção/main 406ace0 preservada. Prévia: https://rosacruzaurea.github.io/civitassolis-staging/publicacoes/ . Próximo passo: revisão humana; merge/produção dependem de pedido concreto. Esta nota de continuidade é local, posterior ao commit publicado.
+
+## Histórico do candidato
+
 # Revisão: Cartas de Amor, 08/12/2026
 
 Candidato para o mesmo PR #3, com Cartas de Amor imediatamente antes de Um Coração Para o Rei nos seis idiomas. Capa e textos históricos preservados; compra direcionada à edição Kindle Amazon B08MTDS585. Os seis livros anteriores e todas as rotas permanecem inalterados.

@@ -32,6 +32,22 @@ try{
  }finally{await ctx.close();}}
  const nojs=await context(390,false);try{const p=await nojs.newPage();await p.goto(base+'/youtube/');check(await p.locator('[data-video-card]:visible').count()===videoCount,'noJS complete gallery');check(await p.locator('#menu-principal').isVisible(),'noJS navigation');await p.goto(base+'/publicacoes/');check(await p.locator('.publication-card').count()===7,'noJS publications');}finally{await nojs.close();}
  for(const l of ['es','fr','de','it']){const ctx=await context(1440);try{const p=await ctx.newPage();await p.goto(base+'/'+l+'/missao-visao-valores/');check(await p.locator('html').getAttribute('lang')===l,l+' language');check(!(await p.locator('h1').innerText()).includes('Missão'),l+' translated title');await p.goto(base+'/'+l+'/publicacoes/');check(await p.locator('.publication-card').count()===7,l+' complete catalog');check((await p.locator('.publication-card').nth(6).innerText()).includes('O Cavalinho Pérola'),l+' new book available');}finally{await ctx.close();}}
+ // Desktop and narrow desktop windows keep navigation visible without a toggle.
+ const navContext=await context(1024);try{const p=await navContext.newPage();
+ for(const lang of ['', 'en/', 'es/', 'fr/', 'de/', 'it/']){
+  await p.goto(base+'/'+lang);
+  for(const width of [768,1023,1024,1280,1440]){
+   await p.setViewportSize({width,height:1000});
+   check(await p.locator('#menu-principal').isVisible()&&!await p.locator('.menu-toggle').isVisible(),`${lang||'pt'} ${width} persistent header navigation`);
+   check(await p.locator('.site-header').evaluate(header=>[...header.querySelectorAll('#menu-principal a')].every(e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&r.bottom<=header.getBoundingClientRect().bottom+1;})),`${lang||'pt'} ${width} header fits`);
+  }
+ }
+ await p.goto(base+'/');await p.setViewportSize({width:767,height:1000});
+ check(!await p.locator('#menu-principal').isVisible()&&await p.locator('.menu-toggle').isVisible(),'767 mobile collapsed');
+ await p.locator('.menu-toggle').click();check(await p.locator('#menu-principal').isVisible(),'767 mobile expands');
+ await p.keyboard.press('Escape');check(!await p.locator('#menu-principal').isVisible(),'767 Escape closes');
+ await p.setViewportSize({width:1024,height:1000});check(await p.locator('#menu-principal').isVisible(),'resize to desktop restores visible navigation');
+ }finally{await navContext.close();}
  check(errors.length===0,'no application page errors');
 }finally{if(browser)await browser.close();fs.writeFileSync(out+'/browser-results.json',JSON.stringify({mode:publicBase?'public':'isolated fixture',results,errors},null,2));}
 console.log(JSON.stringify({checks:results.length,passed:results.filter(x=>x.passed).length,errors}));

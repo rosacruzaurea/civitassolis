@@ -1,3 +1,6 @@
+# Menção editorial · 08/12/2026
+Removida a menção a Editora Rosacruz dos dois livros infantis nos seis idiomas. Capas ICS e autoria Clara Brancaflor preservadas. Sem alteração dos links de compra.
+
 # Autoria infantil · 08/12/2026
 Clara Brancaflor nos dois livros, em todos os seis idiomas. Esta correção acompanha as capas com selo ICS no mesmo PR.
 

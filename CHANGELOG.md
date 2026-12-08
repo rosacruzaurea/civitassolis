@@ -31,3 +31,6 @@
 - Atualizado catálogo para seis livros conforme a referência, com duas novas capas e links oficiais.
 - Atualizados catálogo, seletor de idioma e painéis responsivos de Trabalho Global, incluindo foco nas imagens sobrepostas.
 - Preservados oito caminhos, seis idiomas, 87 vídeos e carregamento opt-in de terceiros.
+
+## Revisão, 08/12/2026
+- Restaura Cartas de Amor no catálogo, com capa local, textos em seis idiomas e link para a edição Kindle na Amazon. Preserva os seis livros existentes e todas as rotas.

@@ -1,3 +1,13 @@
+# Revisão: Cartas de Amor, 08/12/2026
+
+Candidato para o mesmo PR #3, com Cartas de Amor imediatamente antes de Um Coração Para o Rei nos seis idiomas. Capa e textos históricos preservados; compra direcionada à edição Kindle Amazon B08MTDS585. Os seis livros anteriores e todas as rotas permanecem inalterados.
+
+Builds de raiz e staging, validação de assets e metadados aprovados. Conferência dirigida do cartão final em Chrome, 1440/390px: ordem, capa carregada, botão Amazon e ausência de overflow aprovados; capturas inspecionadas. Suíte ampla local por Playwright/CDP interrompida por timeout, sem resultado final. CI remota e prévia devem ser conferidas no commit enviado.
+
+Prévia autorizada: https://rosacruzaurea.github.io/civitassolis-staging/publicacoes/ . Publicação pontual do artefato do PR, não sincronização automática. Merge e produção continuam pendentes de aprovação. Não executar remoções editoriais a partir da pesquisa de ISBN.
+
+## Estado herdado da base, histórico
+
 # Remoção de link duplicado · 2026-12-07
 
 Mesmo PR #3: removido o link redundante abaixo do vídeo de Nossa Organização. O botão de reprodução continua. Sem JavaScript, há apenas um link alternativo com o mesmo rótulo do botão, sem duplicação nem perda de acesso ao vídeo. Alteração comum aos seis idiomas; demais conteúdos preservados. Produção inalterada.

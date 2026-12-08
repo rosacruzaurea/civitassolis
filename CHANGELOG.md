@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.3 · Em revisão
+
+- Removido o link duplicado do vídeo institucional; alternativa de acesso mantida apenas sem JavaScript.
+
+- Na home em português: “Conheça Nossa Missão, Visão e Valores” e “Assista” no vídeo de Nossa Organização. Destinos e demais idiomas preservados.
+
+- Restaurados os símbolos de Arte, Espiritualidade, Ciência e Diálogos conforme a referência. Publicações (livro) e Parcerias (globo) preservados como na produção. SVGs locais, licença Lucide incluída.
+- Traço arredondado e40px nos quatro símbolos novos; traço1.6 e48px nos dois preservados. Rotas e traduções preservadas.
+- Playwright de testes atualizado para 1.65.2.
+
 ## 0.1.2 · Em revisão
 
 - Links de redes sociais com ícones SVG locais e nomes acessíveis. Seletor de idiomas com bandeiras, sem alterar rotas.
@@ -21,3 +31,6 @@
 - Atualizado catálogo para seis livros conforme a referência, com duas novas capas e links oficiais.
 - Atualizados catálogo, seletor de idioma e painéis responsivos de Trabalho Global, incluindo foco nas imagens sobrepostas.
 - Preservados oito caminhos, seis idiomas, 87 vídeos e carregamento opt-in de terceiros.
+
+## Revisão, 08/12/2026
+- Restaura Cartas de Amor no catálogo, com capa local, textos em seis idiomas e link para a edição Kindle na Amazon. Preserva os seis livros existentes e todas as rotas.

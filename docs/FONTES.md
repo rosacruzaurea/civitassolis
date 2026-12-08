@@ -17,3 +17,9 @@ O conteúdo é um retrato editorial, não uma sincronização automática. Revis
 Referência pública `index-approved-state-9e4b2c7`, de 06/11/2026: incluídos **Um Coração Para o Rei** e **O Cavalinho Pérola** com capas AVIF e links Amazon; **Cartas de Amor** saiu da listagem conforme a fonte (mídia anterior preservada). Os quatro registros mantidos conservam as traduções existentes. A fonte atual fornece os dois novos registros somente em português; eles permanecem assim nas seis rotas de idioma, com marcação `lang`, enquanto a interface é traduzida. Sem tradução editorial inferida.
 
 Painéis de Trabalho Global reproduzem sobreposição e destaque por foco/hover, com empilhamento em telas menores. Catálogo usa molduras, cartões alternados e botões de compra da referência; seletor de idiomas usa códigos de país.
+
+## Cartas de Amor: inclusão de 08/12/2026
+
+Restaurados a capa local e os textos/traduções da referência editorial anterior, preservando os seis registros existentes. Destino de compra atualizado para a edição Kindle conferida diretamente na Amazon: https://www.amazon.com.br/Cartas-Amor-Esp%C3%ADrito-Jacob-Beilhart-ebook/dp/B08MTDS585/ . A página atribui a publicação ao Instituto Civitas Solis; capa e título foram comparados. Não atribuir o ISBN do impresso ao eBook. Metadados limitados a formato e editora; preço e avaliação não foram adicionados.
+
+O destino antigo da loja não foi reaproveitado. Sem novas rotas nem alterações do sitemap; um novo link externo de produto. A inclusão não altera os dados ou as capas das edições infantis já cadastradas.

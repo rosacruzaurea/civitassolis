@@ -806,6 +806,24 @@
       "bytes": 29999,
       "sha256": "777ca6f22b712422c32fc15cac447766504d39b8da424dcc877a408a9c29af1f",
       "content_type": "image/avif"
+    },
+    {
+      "url": "https://storage-aws-production.publica.la/bookwire-brazil/issues/2025/04/PNoDImqzHY8yv4VU/8e5159ed-0c9a-48a7-b06a-d457603aa1dc_cover.jpg",
+      "file": "assets/home-books/o-cavalinho-perola-ics.jpg",
+      "bytes": 55278,
+      "sha256": "1667c54f9183fdb6e48ea23e365db2514eba8d49080dd7e7cc3d9e2be670b9fc",
+      "content_type": "image/jpeg",
+      "collected": "2026-12-08",
+      "source_page": "https://livrosdigitais.martinsfontespaulista.com.br/library/publication/o-cavalinho-perola"
+    },
+    {
+      "url": "https://storage-aws-production.publica.la/bookwire-brazil/issues/2025/04/yWu0YSaRbxe2pD4x/26b5d707-37c8-4dad-be9f-58956b6ebe67_cover.jpg",
+      "file": "assets/home-books/um-coracao-para-o-rei-ics.jpg",
+      "bytes": 57162,
+      "sha256": "e5042b29c792331672d775bbfa3267cd70d37dc8be510c9812ccb1e48103c445",
+      "content_type": "image/jpeg",
+      "collected": "2026-12-08",
+      "source_page": "https://livrosdigitais.martinsfontespaulista.com.br/library/publication/um-coracao-para-o-rei"
     }
   ]
 }

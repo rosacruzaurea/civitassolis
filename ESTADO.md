@@ -1,3 +1,6 @@
+# Autoria infantil · 08/12/2026
+Clara Brancaflor nos dois livros, em todos os seis idiomas. Esta correção acompanha as capas com selo ICS no mesmo PR.
+
 # Capas infantis com selo Civitas Solis · 08/12/2026
 
 Mesmo PR #3: capas de Um Coração Para o Rei e O Cavalinho Pérola substituídas pelas imagens originais das fichas digitais Martins Fontes Paulista, com selo Civitas Solis conferido visualmente. Fontes/hashes em content/media.json. Texto, ordem, demais capas e destinos de compra preservados; nenhuma rota editorial alterada. Duas novas URLs de assets locais; arquivos antigos preservados. Builds raiz/staging e14casosChrome locais aprovados. CI e prévia devem ser conferidas no novo head. Menu desktop permanente preservado; produção inalterada.

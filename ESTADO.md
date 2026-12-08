@@ -1,3 +1,14 @@
+# Capas infantis com selo Civitas Solis · 08/12/2026
+
+Mesmo PR #3: capas de Um Coração Para o Rei e O Cavalinho Pérola substituídas pelas imagens originais das fichas digitais Martins Fontes Paulista, com selo Civitas Solis conferido visualmente. Fontes/hashes em content/media.json. Texto, ordem, demais capas e destinos de compra preservados; nenhuma rota editorial alterada. Duas novas URLs de assets locais; arquivos antigos preservados. Builds raiz/staging e14casosChrome locais aprovados. CI e prévia devem ser conferidas no novo head. Menu desktop permanente preservado; produção inalterada.
+
+## Histórico
+
+# Prévia conferida · 08/12/2026
+PR3/head5ca569b; staging9931f9a/deploy47963400060 aprovado. CI183/183,33casosChrome públicos e5HTTP/hash aprovados. Menu permanente a partir de768px; produção406ace0 preservada. Revisão/merge pendentes. Nota local posterior ao envio.
+
+## Histórico
+
 # Menu permanente no desktop · 2026-12-08
 
 Mesmo PR #3: navegação sempre visível na barra superior a partir de 768px; menu retrátil mantido abaixo dessa largura. Links podem quebrar linha quando necessário, sem desaparecer. Seis idiomas e destinos preservados; zero alterações de URLs. Builds raiz/staging e verificação dirigida local em Chrome aprovados. CI e publicação do novo candidato devem ser conferidas no head enviado. Produção permanece inalterada; merge depende de revisão e pedido concreto.
